@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>patient Registry</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="container">
+    <h1>patient Registration Form</h1>
+    <form action="/register" method="POST">
+        <label>patient Name</label>
+        <input type ="text" name="patientname" required>
+        <br><br>
+        <label>disease</label>
+        <input type="text" name="disease" required>
+        <br><br>
+         <label>Date of Admission:</label>
+<input type="date" name="admissionDate" required>
+        <br><br>
+        <button type="submit">Register</button>
+    </form>
+    <br><br>
+    <a href="/patients">View Registered Patients</a>
+    </div>
+</body>
+</html>
